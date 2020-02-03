@@ -1,6 +1,7 @@
 ### 3.42 Ratio G80 series limited-slip:
 ![Getrag Diff](https://github.com/servaasusa/LFX/blob/master/diff/GetragDiff.jpg)
 15793754 - superseded now by 25873500
+[according to](https://forum.miata.net/vb/showpost.php?p=8661919&postcount=324)
 
 ### Tools used to pull from 2006 Cadillac 3.6L STS:
 * 21 mm wrench, deep and shallow socket (3x mount bolts, suspension hardware)
