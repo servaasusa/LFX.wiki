@@ -18,4 +18,8 @@ https://www.rockauto.com/info/316/PT2893_Primary__ra_t.jpg
 * power steering pump reservoir (ACDELCO 92233427)
 * power steering pump reservoir bracket (ACDELCO 92203657)
 * valvecover gasket (ULTRA-POWER VS50808R)
+* Crank to Flywheel - 11569956, 8x req(?)
+* Pressure plate to flywheel - 11611397, 6x req
+* Engine to Flywheel cover plate, probably won't come with engine - 24222918
+* Oil pan https://www.gmpartsstore.com/oem-parts/gm-oil-pan-12666372
 
