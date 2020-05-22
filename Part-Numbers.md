@@ -1,17 +1,18 @@
-https://www.gmpartsstore.com/
-https://www.rockauto.com/
+
 * bellhousing bolts?
-* Balancer Bolt (11549124) $2.75
+* PCV Vent > Manifold vacuum Tube (12638437) $10
+* PCV Crankase inlet > Filtered (Post MAF) air (12648746) $25
+* Balancer Bolt (11549124) $3
 * 2015 Oil pan (12666372) $128
 * oil filter adapter housing to block gasket (ACDelco 12634318) $4
+* Oil Pressure Sending Unit (12674782) $30
 * flex fuel sensor (ACDelco 13577429)
 * Flywheel to crank (11569956), 8x $3
 * Pressure plate to flywheel (11611397), 6x $3
 * Engine to Flywheel cover plate (24222918) $5
 * ECU Mount Bracket (22897960) $10
 * Clutch position sensor/switch (ACDelco 20995840)
-* Clutch Pedal Position Switch Connector (ACDELCO PT2893)
-https://www.rockauto.com/info/316/PT2893_Primary__ra_t.jpg
+* Clutch Pedal Position Switch Connector (ACDELCO PT2893) https://www.rockauto.com/info/316/PT2893_Primary__ra_t.jpg
 * ac refrigerant pressure sensor (ACDELCO 1551343)
 * A/C Refrigerant Pressure Sensor Connector (ACDELCO PT2319/STANDARD MOTOR PRODUCTS HP4440)
 * alternator (ACDELCO 13597236)
@@ -28,4 +29,9 @@ https://www.rockauto.com/info/316/PT2893_Primary__ra_t.jpg
 * Valve Cover Gasket Right (12664358) $10
 * Valve Cover Gasket Left (12664357) $10
 * valvecover gasket (ULTRA-POWER VS50808R)
+Source parts from
+https://www.gmpartsstore.com/
+https://www.gmpartsdirect.com/
+https://www.rockauto.com/
+https://www.amazon.com/
 
