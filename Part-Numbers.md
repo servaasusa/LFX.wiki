@@ -1,5 +1,6 @@
 
 * bellhousing bolts?
+* brake position sensor (13597418) $20
 * PCV Vent > Manifold vacuum Tube (12638437) $10
 * PCV Crankase inlet > Filtered (Post MAF) air (12648746) $25
 * Balancer Bolt (11549124) $3
