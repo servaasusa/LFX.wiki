@@ -32,3 +32,8 @@
 * 3.73 – 25873497 (supersedes 15793718)
 * 3.91 – 25968531 (supersedes 25858218)
 
+### Cheap Front Poly mount
+* cut out rubber but leave metal sleeve in place
+* Use poly 1-3/4" OD Rear From Shackle bushings for Chevy Truck (Energy Suspension 3.2125g)
+* note - Poly bushings and center sleeve will need to be cut down as front mount isn't as deep as shackle holes
+
